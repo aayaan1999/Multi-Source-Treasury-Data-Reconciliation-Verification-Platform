@@ -42,6 +42,10 @@ frontend/dist/
 .netlify/
 .vercel/
 
+# Security-audit skill reports (.claude/skills/security-audit) — they list unfixed weaknesses,
+# so they stay on each person's machine and are never committed.
+security-audits/
+
 # Local-only files, kept out of Git on purpose
 Microsoft Edge.lnk
 bank-data/upload-test_2026-09-30/Demo Flow.pdf

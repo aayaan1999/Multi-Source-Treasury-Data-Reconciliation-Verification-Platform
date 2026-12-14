@@ -280,6 +280,18 @@ or OCR preprocessing step before anything reaches Notebook 1. Don't assume a new
 system slots into the pipeline unchanged without confirming its actual export format first (see
 `PREREQUISITES.md` open question 8).
 
+## Security Audits
+
+`.claude/skills/security-audit/` is Cloudflare's security-audit skill
+(https://github.com/cloudflare/security-audit-skill, MIT — `LICENSE-cloudflare`), committed so
+everyone on the project gets the same version. It starts from plain requests ("security audit of
+./backend only", "security review of this branch against main", "write a threat model file for
+this repository"). Save every report under `security-audits/` (git-ignored — reports list unfixed
+weaknesses, never commit them). Full audits are costly (roughly $17-51 and 1-2.5 hours for a
+medium repo), so prefer folder-scoped audits or branch reviews and let the skill show its estimate
+first. Findings are leads from reading code, not proof — confirm one before fixing it. To update:
+pull the upstream repo and copy `skills/security-audit` over this folder with `cp -rL`, then commit.
+
 ## Roadmap
 
 **`3-WEEK-POC-PLAN.md` is the plan currently being executed.** Per an explicit "no cuts" decision,
